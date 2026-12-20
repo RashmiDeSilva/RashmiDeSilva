@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Rashmi De Silva</h1>
 
-<h3 align="center">📊 Data Science Undergraduate | Aspiring Data Scientist | AI/ML Enthusiast</h3>
+<h3 align="center">📊 Data Science Undergraduate | Aspiring Data Science | AI/ML Enthusiast</h3>
 
 <p align="center">
   <a href="https://rashmidesilva.github.io/"><img src="https://img.shields.io/badge/Portfolio-rashmidesilva.github.io-6e40c9?style=flat&logo=githubpages&logoColor=white" /></a>
@@ -27,7 +27,7 @@ I'm passionate about **data analytics, machine learning, data warehousing and bu
 
 🔭 Currently building: data warehouse / BI projects, ML models and full-stack apps
 🎯 **Open to Data Science internships**
-🤝 Volunteer with **Women in FOSS (SLIIT)** and the **Data Science Student Committee**
+
 
 </td>
 <td valign="top">
