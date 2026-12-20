@@ -73,13 +73,13 @@ rashmi@github:~/profile
 
 | Project | Description | Tech |
 |---|---|---|
+| 📊 [Olist Sales Performance Monitoring](https://rashmidesilva.github.io/) | End-to-end BI project on Brazilian e-commerce data: data warehouse, forecasting and Power BI dashboards | SQL, Power BI, Python |
 | 🧠 [Student Depression Prediction](https://github.com/RashmiDeSilva/student-depression-prediction-system) | ML system predicting student depression risk; compared 5 models on 27,901 responses | Python, Flask, React, MySQL |
 | 🛒 [INVIGO – Smart Grocery](https://github.com/RashmiDeSilva/Smart-Grocery-Management-System-Product-Management-Module) | Product management module for a grocery management system | MongoDB, Express, React, Node.js |
-| 🏠 [SMRP Nestora](https://github.com/RashmiDeSilva/SMRP-NESTORA) | Mobile boarding/accommodation management app for students and interns | React Native, Node.js, MongoDB |
 | 🌴 [Sri Lanka Tours](https://github.com/RashmiDeSilva/sri-lanka-tours) | Tour management platform: destinations, custom tours, guide booking, reviews | Java, Spring Boot, MySQL |
 | 🌾 [Agri Market Agent](https://github.com/RashmiDeSilva/-agri-market-agent) | Conversational vegetable-price assistant | Python, Google ADK, Gemini |
 
-📌 More (BI dashboards, data warehousing, statistical modelling) on my **[portfolio](https://rashmidesilva.github.io/)**: Olist Sales Performance, MedCost Insight, DataCo Supply Chain DW & BI, MindCare AI.
+📌 More (BI dashboards, data warehousing, statistical modelling) on my **[portfolio](https://rashmidesilva.github.io/)**: MedCost Insight, DataCo Supply Chain DW & BI, MindCare AI.
 
 ---
 
