@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Rashmi De Silva</h1>
 
-<h3 align="center">📊 Data Science Undergraduate | Aspiring Data Science | AI/ML Enthusiast</h3>
+<h3 align="center">📊 Data Science Undergraduate </h3>
+
+<h3 align="center"> Passionate About Data Analytics | Data Warehousing | Power BI | AI & Machine Learning</h3>
 
 <p align="center">
   <a href="https://rashmidesilva.github.io/"><img src="https://img.shields.io/badge/Portfolio-rashmidesilva.github.io-6e40c9?style=flat&logo=githubpages&logoColor=white" /></a>
